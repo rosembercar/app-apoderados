@@ -1,0 +1,7 @@
+{
+  "name": "app-apoderados",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue-vite"
+}
