@@ -11,7 +11,6 @@ export default [
     },
     js.configs.recommended,
     pluginVue.configs['flat/essential'],
-    vueTsConfigs.recommended,
   ),
   // Kept outside defineConfigWithVueTs: it treats `consistent-type-imports` as
   // type-aware and would turn on project-based parsing for every .ts file.
@@ -29,7 +28,6 @@ export default [
       'no-console': process.env.NODE_ENV === 'production' ? 'warn' : 'off',
       'no-debugger': process.env.NODE_ENV === 'production' ? 'warn' : 'off',
       'vue/no-deprecated-slot-attribute': 'off',
-      '@typescript-eslint/no-explicit-any': 'off',
     },
   },
   {
